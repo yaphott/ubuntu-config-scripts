@@ -15,6 +15,7 @@ PACKAGE_NAMES=(
     gparted
     handbrake
     imagemagick
+    inotify-tools
     jq
     libreoffice
     linssid
